@@ -1,11 +1,12 @@
+# Python virtual environment
 .venv/
-__pycache__
+
+# Large dataset
+data/household_power_consumption.txt
+
+# Python cache
+__pycache__/
 *.pyc
-.ipynb_checkpoints
-data/
-data/household_power_consumption.txt
-data/household_power_consumption.txt
-data
-output/
-data/household_power_consumption.txt
-.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
