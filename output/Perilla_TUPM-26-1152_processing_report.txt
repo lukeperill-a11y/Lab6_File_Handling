@@ -1,0 +1,12 @@
+FILE HANDLING REPORT
+----------------------------------------
+Last Name: Perilla
+Student ID: TUPM-26-1152
+Seed Digit: 2
+ID Sum: 17
+Verification Value: 121
+Dataset Sample Size: 67
+Valid Records: 67
+Average Global Active Power: 4.079
+JSON File: Perilla_TUPM-26-1152_record.json
+Backup File: Perilla_TUPM-26-1152_record.csv

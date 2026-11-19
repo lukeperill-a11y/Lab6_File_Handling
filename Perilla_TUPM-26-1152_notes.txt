@@ -1,0 +1,5 @@
+Student: Perilla
+Student ID: TUPM-26-1152
+Seed Digit: 2
+ID Sum: 17
+Verification value: 121
