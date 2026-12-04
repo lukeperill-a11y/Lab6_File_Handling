@@ -1,0 +1,10 @@
+{
+    "student_id": "TUPM-26-1152",
+    "records_processed": 1017,
+    "invalid_records_skipped": 0,
+    "target_status_class": "5xx",
+    "records_in_target_class": 0,
+    "count_per_status_code": {},
+    "five_most_requested_urls": [],
+    "filtered_csv": "ex1_filtered_records.csv"
+}
